@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lanchonete Sabor da Ilha | São José - SC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOPO E MENU DE NAVEGAÇÃO (D1) -->
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <h1 class="logo">🍔 Sabor da Ilha</h1>
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#pedido">Monte seu pedido</a></li>
+          <li><a href="#orcamento">Orçamento</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- SEÇÃO CARDÁPIO (C1, D2) -->
+    <section id="cardapio" class="secao">
+      <h2>Nosso Cardápio</h2>
+      <p class="subtitulo">Lanches preparados na hora com ingredientes frescos.</p>
+
+      <div class="grid-cardapio">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80" alt="X-Salada artesanal com alface e tomate">
+          <div class="card-info">
+            <h3>X-Salada</h3>
+            <p>Pão brioche, hambúrguer artesanal 150g, queijo muçarela, alface americana, tomate e maionese da casa.</p>
+            <span class="preco">R$ 18,00</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=500&q=80" alt="X-Bacon com fatias crocantes de bacon">
+          <div class="card-info">
+            <h3>X-Bacon</h3>
+            <p>Pão brioche, hambúrguer artesanal 150g, queijo cheddar derretido, fatias crocantes de bacon e molho especial.</p>
+            <span class="preco">R$ 22,00</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=500&q=80" alt="Porção de batata frita crocante">
+          <div class="card-info">
+            <h3>Batata frita</h3>
+            <p>Porção individual (250g) de batatas palito sequinhas e crocantes, temperadas com sal e páprica.</p>
+            <span class="preco">R$ 12,00</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=500&q=80" alt="Lata de refrigerante gelado">
+          <div class="card-info">
+            <h3>Refrigerante lata</h3>
+            <p>Lata 350ml bem gelada. Sabores disponíveis: Cola, Guaraná, Laranja ou Limão.</p>
+            <span class="preco">R$ 6,00</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=500&q=80" alt="Copo de suco natural de laranja">
+          <div class="card-info">
+            <h3>Suco natural</h3>
+            <p>Copo 400ml feito com fruta fresca espremida na hora (Laranja, Limão ou Maracujá).</p>
+            <span class="preco">R$ 8,00</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SEÇÃO MONTE SEU PEDIDO (C2) -->
+    <section id="pedido" class="secao">
+      <h2>Monte seu Pedido</h2>
+      <p class="subtitulo">Pedidos <strong>acima de R$ 50,00</strong> ganham <strong>10% de desconto</strong> automático!</p>
+
+      <div class="caixa-pedido">
+        <div class="item-pedido">
+          <label for="qtd-xsalada">X-Salada (R$ 18,00)</label>
+          <input type="number" id="qtd-xsalada" min="0" value="0" data-preco="18">
+        </div>
+
+        <div class="item-pedido">
+          <label for="qtd-xbacon">X-Bacon (R$ 22,00)</label>
+          <input type="number" id="qtd-xbacon" min="0" value="0" data-preco="22">
+        </div>
+
+        <div class="item-pedido">
+          <label for="qtd-batata">Batata frita (R$ 12,00)</label>
+          <input type="number" id="qtd-batata" min="0" value="0" data-preco="12">
+        </div>
+
+        <div class="item-pedido">
+          <label for="qtd-refri">Refrigerante lata (R$ 6,00)</label>
+          <input type="number" id="qtd-refri" min="0" value="0" data-preco="6">
+        </div>
+
+        <div class="item-pedido">
+          <label for="qtd-suco">Suco natural (R$ 8,00)</label>
+          <input type="number" id="qtd-suco" min="0" value="0" data-preco="8">
+        </div>
+
+        <div class="resumo-valores">
+          <p>Subtotal: <strong id="valor-subtotal">R$ 0,00</strong></p>
+          <p class="texto-desconto">Desconto (10% acima de R$ 50): <strong id="valor-desconto">R$ 0,00</strong></p>
+          <p class="texto-total">Total a pagar: <strong id="valor-total">R$ 0,00</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO ORÇAMENTO PARA FESTAS (C3, D4) -->
+    <section id="orcamento" class="secao">
+      <h2>Orçamento para Festas</h2>
+      <p class="subtitulo">Vai fazer um evento em São José ou região? Peça seu orçamento sem compromisso.</p>
+
+      <form id="form-orcamento" class="formulario" novalidate>
+        <div class="campo">
+          <label for="nome">Nome completo *</label>
+          <input type="text" id="nome" name="nome" placeholder="Ex: Maria Silva" required>
+        </div>
+
+        <div class="campo">
+          <label for="email">E-mail *</label>
+          <input type="email" id="email" name="email" placeholder="Ex: maria@email.com" required>
+        </div>
+
+        <div class="campo">
+          <label for="data-evento">Data do evento *</label>
+          <input type="date" id="data-evento" name="data-evento" required>
+        </div>
+
+        <div class="campo">
+          <label for="mensagem">Detalhes do pedido (quantidade de convidados, itens desejados)</label>
+          <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte-nos sobre sua festa..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-enviar">Solicitar Orçamento</button>
+        <p id="feedback-form" class="feedback" role="alert"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- RODAPÉ (D3) -->
+  <footer class="rodape">
+    <div class="container">
+      <p><strong>Lanchonete Sabor da Ilha</strong></p>
+      <p>📍 Av. Presidente Kennedy, 1250 - Campinas, São José - SC</p>
+      <p>🕒 Funcionamento: Terça a Domingo, das 18h às 23h30</p>
+      <p class="creditos">Imagens ilustrativas: Acervo gratuito Unsplash (Fotógrafos: Haseeb Jamil, Mike, Deryn Macey, James Yarema e Greg Rosenke).</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
